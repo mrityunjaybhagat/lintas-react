@@ -1,0 +1,2 @@
+import ProductLayout,{makeImages,range} from '../components/ProductLayout.jsx';
+export default function Moulds(){return <ProductLayout title="Moulds & Engineering" description="Explore engineering items and components from the supplied Lintas catalogue." cover="/images/products/ex-div-eng-4.webp" images={makeImages('ex-div-eng',range(7),'Engineering item')} note="These photographs were supplied under engineering items. Contact us for confirmed mould specifications and availability."/>;}

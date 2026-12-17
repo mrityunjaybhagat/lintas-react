@@ -1,0 +1,3 @@
+import Gallery from './Gallery.jsx';
+const awards=[{src:'/images/vijeta.webp',alt:'Vijeta Award ceremony',caption:'Vijeta Award'},{src:'/images/indiaacheivers.webp',alt:'India Achievers Award ceremony',caption:'India Achievers Award'},{src:'/images/skochaward.webp',alt:'SKOCH Award certificate',caption:'SKOCH Award'}];
+export default function Awards(){return <section className="section section-soft"><div className="container"><div className="section-header"><div><span className="eyebrow">Recognition</span><h2>Awards &amp; achievements</h2></div></div><Gallery images={awards} title="Awards" className="awards-grid"/></div></section>;}

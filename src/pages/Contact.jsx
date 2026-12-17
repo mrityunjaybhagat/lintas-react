@@ -1,0 +1,10 @@
+import { Link } from 'react-router-dom';
+import { MapPin, Phone, Mail, Printer, ArrowUpRight } from 'lucide-react';
+import PageHero from '../components/PageHero.jsx';
+const location='Lintas Packaging Private Limited, S-53 Phase III, Kasba Industrial Estate, Kolkata 700107 India';
+export default function Contact(){return <><PageHero title="Contact us" description="Speak to our team about packaging requirements, product specifications and business enquiries."/><section className="section"><div className="container contact-layout"><div><span className="eyebrow">Head office</span><h2>We’re here to help.</h2><div className="contact-list">
+  <div><MapPin/><span><strong>Address</strong><p>S-53, Phase III, Kasba Industrial Estate<br/>Kolkata – 700107, West Bengal, India</p></span></div>
+  <div><Phone/><span><strong>Phone</strong><a href="tel:+913324422521">+91 33 2442 2521</a><a href="tel:+919038030709">+91 90380 30709</a></span></div>
+  <div><Mail/><span><strong>Email</strong><a href="mailto:info@lintaspackaging.com">info@lintaspackaging.com</a><a href="mailto:lintaspackagingpvtltd@gmail.com">lintaspackagingpvtltd@gmail.com</a></span></div>
+  <div><Printer/><span><strong>Fax</strong><p>+91 33 2442 2521</p></span></div>
+</div><Link className="btn btn-primary" to="/feedback">Send an enquiry <ArrowUpRight size={18}/></Link></div><div className="map-card"><iframe title="Map of Kasba Industrial Estate, Kolkata" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7371.21369697952!2d88.38233756110291!3d22.51892932045414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a027134b0d09d9b%3A0x111ebb7da48491f7!2sKasba%2C+Kolkata%2C+West+Bengal!5e0!3m2!1sen!2sin!4v1431509592641" loading="lazy" referrerPolicy="no-referrer-when-downgrade"/><div><strong>Kasba Industrial Estate</strong><a className="text-link" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`} target="_blank" rel="noreferrer">Open in Google Maps <ArrowUpRight size={17}/></a></div></div></div></section></>;}

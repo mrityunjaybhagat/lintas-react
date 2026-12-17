@@ -1,0 +1,2 @@
+import ProductLayout,{makeImages,range} from '../components/ProductLayout.jsx';
+export default function RawMaterials(){return <ProductLayout title="Raw Materials" description="Mild steel and galvanised raw materials for industrial applications." cover="/images/raw-meterial.webp" images={makeImages('raw',range(3),'Raw material')} features={['Mild steel and galvanised materials','Material selection for industrial requirements','Quality control based on applicable specifications']}/>;}
